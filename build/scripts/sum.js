@@ -1,0 +1,1 @@
+function ಠ_ಠ280(o,r){return o+r}module.ಠ_ಠ281=ಠ_ಠ280;
